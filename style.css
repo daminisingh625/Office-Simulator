@@ -1,0 +1,15 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#canvas{
+  border: 10px solid black;
+  height: 90vh;
+  width: 40vw;
+}
